@@ -1,0 +1,8 @@
+structure,residue,rsa,bfactor_or_plddt,shortest_contact,second_contact,to_Asp171_carboxylate,to_Asp176,to_beta_subunit,to_laminin
+"7CEB (X-ray, 2.89 A)",ARG153,0.045,78.3,ASP171 OD2 2.53,ASP171 OD1 2.64,2.53,8.25,11.36,
+"7CEC (cryo-EM, 3.9 A)",ARG153,0.064,104.7,TYR135 OH 2.78,ASP171 OD2 3.02,3.02,6.82,10.78,8.32
+AlphaFold 3 model_0,ARG153,0.118,86.6,GLY170 O 2.33,TYR155 OH 3.33,3.6,8.17,11.31,
+AlphaFold 3 model_1,ARG153,0.126,86.5,GLY170 O 2.3,ASP171 OD1 3.1,3.1,8.04,11.27,
+AlphaFold 3 model_2,ARG153,0.127,86.5,GLY170 O 2.55,TYR155 OH 3.07,4.34,8.46,11.32,
+AlphaFold 3 model_3,ARG153,0.123,86.9,GLY170 O 2.25,GLY170 O 3.3,3.38,8.38,11.33,
+AlphaFold 3 model_4,ARG153,0.136,86.4,TYR155 OH 2.42,GLY170 O 2.69,4.83,8.35,11.27,

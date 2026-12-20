@@ -1,0 +1,14 @@
+structure,residue,rotamer,pairs_below_3A,closest_contact_A
+"7CEB",Arg153 (as built),-,3,2.53
+"7CEB",Trp153,1,18,1.74
+"7CEB",Trp153,2,30,0.42
+"7CEB",Trp153,3,31,1.43
+"7CEB",Trp153,4,37,1.37
+"7CEB",Trp153,5,17,2.23
+"7CEB",Trp153,6,32,0.45
+"AlphaFold 3 model_0",Arg153 (as built),-,2,2.33
+"AlphaFold 3 model_0",Trp153,1,29,0.79
+"AlphaFold 3 model_0",Trp153,2,24,1.4
+"AlphaFold 3 model_0",Trp153,3,17,0.99
+"AlphaFold 3 model_0",Trp153,4,20,0.73
+"AlphaFold 3 model_0",Trp153,5,31,0.86

@@ -1,0 +1,9 @@
+# ITGA6 MANE Select transcript NM_000210.4 / ENST00000684293.1, Ensembl release 116 (GRCh38)
+# computed in homework 3 from the Ensembl REST exon table
+five_prime_utr_nt       203
+cds_nt                  3222
+exons                   26
+last_exon_coding_nt     0        # the final exon is entirely untranslated
+last_junction_cdna      c.*22    # 22 nt downstream of the stop codon
+nmd_boundary            c.3194   # last junction - 50 nt, codon 1065 of 1073
+nmd_competent_fraction  0.991

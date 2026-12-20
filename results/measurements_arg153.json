@@ -1,0 +1,277 @@
+{
+ "rows": [
+  {
+   "structure": "7CEB (X-ray, 2.89 A)",
+   "residue": "ARG153",
+   "rsa": 0.045,
+   "bfactor_or_plddt": 78.3,
+   "polar_contacts": [
+    {
+     "from": "NE",
+     "to": "ASP171 OD2",
+     "distance": 2.53
+    },
+    {
+     "from": "NH2",
+     "to": "ASP171 OD1",
+     "distance": 2.64
+    },
+    {
+     "from": "NH2",
+     "to": "ASP171 OD2",
+     "distance": 3.07
+    },
+    {
+     "from": "NH1",
+     "to": "ASP100 OD1",
+     "distance": 3.27
+    }
+   ],
+   "to_Asp171_carboxylate": 2.53,
+   "to_Asp176": 8.25,
+   "to_beta_subunit": 11.36
+  },
+  {
+   "structure": "7CEC (cryo-EM, 3.9 A)",
+   "residue": "ARG153",
+   "rsa": 0.064,
+   "bfactor_or_plddt": 104.7,
+   "polar_contacts": [
+    {
+     "from": "NH2",
+     "to": "TYR135 OH",
+     "distance": 2.78
+    },
+    {
+     "from": "NH2",
+     "to": "ASP171 OD2",
+     "distance": 3.02
+    },
+    {
+     "from": "NE",
+     "to": "ASP171 OD1",
+     "distance": 3.31
+    },
+    {
+     "from": "NH1",
+     "to": "ASP171 OD2",
+     "distance": 3.42
+    },
+    {
+     "from": "NH1",
+     "to": "ASP171 OD1",
+     "distance": 3.43
+    }
+   ],
+   "to_Asp171_carboxylate": 3.02,
+   "to_Asp176": 6.82,
+   "to_beta_subunit": 10.78,
+   "to_laminin": 8.32,
+   "Asp_Arg176_to_laminin": 2.98,
+   "Asp_Arg178_to_laminin": 2.94
+  },
+  {
+   "structure": "AlphaFold 3 model_0",
+   "residue": "ARG153",
+   "rsa": 0.118,
+   "bfactor_or_plddt": 86.6,
+   "polar_contacts": [
+    {
+     "from": "NE",
+     "to": "GLY170 O",
+     "distance": 2.33
+    },
+    {
+     "from": "NH1",
+     "to": "TYR155 OH",
+     "distance": 3.33
+    },
+    {
+     "from": "NH2",
+     "to": "GLY170 O",
+     "distance": 3.33
+    }
+   ],
+   "to_Asp171_carboxylate": 3.6,
+   "to_Asp176": 8.17,
+   "to_beta_subunit": 11.31
+  },
+  {
+   "structure": "AlphaFold 3 model_1",
+   "residue": "ARG153",
+   "rsa": 0.126,
+   "bfactor_or_plddt": 86.5,
+   "polar_contacts": [
+    {
+     "from": "NE",
+     "to": "GLY170 O",
+     "distance": 2.3
+    },
+    {
+     "from": "NH2",
+     "to": "ASP171 OD1",
+     "distance": 3.1
+    },
+    {
+     "from": "NH1",
+     "to": "TYR155 OH",
+     "distance": 3.27
+    },
+    {
+     "from": "NH2",
+     "to": "GLY170 O",
+     "distance": 3.41
+    }
+   ],
+   "to_Asp171_carboxylate": 3.1,
+   "to_Asp176": 8.04,
+   "to_beta_subunit": 11.27
+  },
+  {
+   "structure": "AlphaFold 3 model_2",
+   "residue": "ARG153",
+   "rsa": 0.127,
+   "bfactor_or_plddt": 86.5,
+   "polar_contacts": [
+    {
+     "from": "NE",
+     "to": "GLY170 O",
+     "distance": 2.55
+    },
+    {
+     "from": "NH2",
+     "to": "TYR155 OH",
+     "distance": 3.07
+    },
+    {
+     "from": "NH1",
+     "to": "TYR155 OH",
+     "distance": 3.22
+    }
+   ],
+   "to_Asp171_carboxylate": 4.34,
+   "to_Asp176": 8.46,
+   "to_beta_subunit": 11.32
+  },
+  {
+   "structure": "AlphaFold 3 model_3",
+   "residue": "ARG153",
+   "rsa": 0.123,
+   "bfactor_or_plddt": 86.9,
+   "polar_contacts": [
+    {
+     "from": "NE",
+     "to": "GLY170 O",
+     "distance": 2.25
+    },
+    {
+     "from": "NH2",
+     "to": "GLY170 O",
+     "distance": 3.3
+    },
+    {
+     "from": "NH1",
+     "to": "TYR155 OH",
+     "distance": 3.38
+    },
+    {
+     "from": "NH2",
+     "to": "ASP171 OD1",
+     "distance": 3.38
+    }
+   ],
+   "to_Asp171_carboxylate": 3.38,
+   "to_Asp176": 8.38,
+   "to_beta_subunit": 11.33
+  },
+  {
+   "structure": "AlphaFold 3 model_4",
+   "residue": "ARG153",
+   "rsa": 0.136,
+   "bfactor_or_plddt": 86.4,
+   "polar_contacts": [
+    {
+     "from": "NH2",
+     "to": "TYR155 OH",
+     "distance": 2.42
+    },
+    {
+     "from": "NE",
+     "to": "GLY170 O",
+     "distance": 2.69
+    }
+   ],
+   "to_Asp171_carboxylate": 4.83,
+   "to_Asp176": 8.35,
+   "to_beta_subunit": 11.27
+  }
+ ],
+ "comparisons": {
+  "7CEB_vs_7CEC_propeller_CA_rmsd": [
+   0.65,
+   213
+  ],
+  "model_vs_7CEB": [
+   {
+    "model": 0,
+    "propeller_CA_rmsd": [
+     2.96,
+     213
+    ],
+    "local_CA_rmsd_n_sidechain_rmsd": [
+     0.72,
+     27,
+     1.83
+    ]
+   },
+   {
+    "model": 1,
+    "propeller_CA_rmsd": [
+     4.23,
+     213
+    ],
+    "local_CA_rmsd_n_sidechain_rmsd": [
+     0.71,
+     27,
+     1.83
+    ]
+   },
+   {
+    "model": 2,
+    "propeller_CA_rmsd": [
+     1.99,
+     213
+    ],
+    "local_CA_rmsd_n_sidechain_rmsd": [
+     0.72,
+     27,
+     1.61
+    ]
+   },
+   {
+    "model": 3,
+    "propeller_CA_rmsd": [
+     2.34,
+     213
+    ],
+    "local_CA_rmsd_n_sidechain_rmsd": [
+     0.71,
+     27,
+     1.84
+    ]
+   },
+   {
+    "model": 4,
+    "propeller_CA_rmsd": [
+     2.29,
+     213
+    ],
+    "local_CA_rmsd_n_sidechain_rmsd": [
+     0.72,
+     27,
+     1.56
+    ]
+   }
+  ]
+ }
+}

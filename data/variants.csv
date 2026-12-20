@@ -1,0 +1,13 @@
+hgvs_c,protein,canonical_residue,block,class,accession,classification,case_phenotype
+c.140C>T,p.(Ser47Leu),47,beta-propeller,missense,VCV001526406.2; PMID 14675179,P/LP,yes
+c.415C>T,p.(Gln139Ter),139,beta-propeller,nonsense,PMID 39583125,LP,yes
+c.442C>T,p.(Arg148Ter),148,beta-propeller,nonsense,VCV000870820.44,P/LP,no
+c.457C>T,p.(Arg153Trp),153,beta-propeller,missense,VCV003600863.1; PMID 39583125,VUS,yes
+c.809del,p.(Ser270fs),309,beta-propeller,frameshift,VCV000014745.3; PMID 9185503,P,yes
+c.1612C>T,p.(Gln538Ter),577,thigh,nonsense,VCV002801101.3,P,no
+c.1688dup,p.(Met563Ilefs*10),602,thigh,frameshift,PMID 37525771,LP,yes
+c.1933C>T,p.(Arg645Ter),684,calf-1,nonsense,VCV003585017.1,LP,no
+c.2564G>A,p.(Trp855Ter),894,calf-2,nonsense,VCV002694533.3,P,no
+c.2843_2844dup,p.(Ser949Argfs*15),988,calf-2,frameshift,PMID 31502654,not classified,yes
+c.2926C>T,p.(Arg976Ter),1015,calf-2,nonsense,VCV000632334.10,P/LP,no
+c.3044G>A,p.(Trp1015Ter),1054,TM helix,nonsense,VCV003585047.1,LP,no

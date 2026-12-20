@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/7CEB.cif
+data/7CEC.cif
+data/P23229.fasta

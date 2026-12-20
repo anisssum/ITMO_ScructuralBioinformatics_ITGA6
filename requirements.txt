@@ -1,0 +1,5 @@
+# versions used to produce the files in results/
+biopython==1.89
+numpy==2.5.3
+matplotlib==3.11.2
+pymol-open-source-whl==3.2.0.3
